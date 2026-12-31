@@ -17,3 +17,5 @@ I used EmporiUm’s sample sales data to analyze in-store revenue across Florida
 - **[Interactive Power BI report](./Lacerna_Capstone_3.pbix)** — Page 1 shows regional trends and sales by state and category. Page 2 lets managers filter by year and state to explore the top 10 stores, products, and fiction and non-fiction books by revenue.
 - **[PowerPoint presentation](./Lacerna_Capstone3%28Powerpoint%29.pptx)** — I presented the findings to a regional management audience and recommended positioning EmporiUm as a one-stop destination for academic and lifestyle essentials.
 - **Recorded walkthrough** — Link coming soon.
+
+Video Presentation Link: https://drive.google.com/file/d/1fOImWnE-sh_9Z_Rk1RwTd8nJqyAFw-kE/view?usp=drive_link
